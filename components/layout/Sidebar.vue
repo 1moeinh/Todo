@@ -47,6 +47,8 @@
         <hr>
         <nuxt-link class="flex p-3 pr-[30px] mt-3 gap-3 hover:bg-blue-600 rounded hover:text-white" to="/formbuilder">فرم ساز</nuxt-link>
         <hr>
+            <nuxt-link class="flex p-3 pr-[30px] mt-3 gap-3 hover:bg-blue-600 rounded hover:text-white" to="/iranmap">هیت مپ ایران</nuxt-link>
+        <hr>
     </div>
 </template>
 
