@@ -47,7 +47,7 @@
                         v-if="element.visibility.dependsOn"
                         type="text"
                         v-model="element.visibility.value"
-                        placeholder="مقدار شرط (مثلا 2)"
+                        placeholder="مقدار شرط (مثلا 3)"
                     />
                 </div>
 
